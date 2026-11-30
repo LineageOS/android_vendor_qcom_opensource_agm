@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06e2b6e5_593772d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-30T17:43:47Z",
+      "side": 1,
+      "message": "Need to find where this is defined:\n\n```\nhardware/qcom-caf/sm8750/audio/agm/service/src/graph_module.c:1954:33: error: invalid application of \u0027sizeof\u0027 to an incomplete type \u0027struct param_id_spr_session_time_reset_info_t\u0027\n 1954 |     size_t param_payload_size \u003d sizeof(struct param_id_spr_session_time_reset_info_t);\n      |                                 ^     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nhardware/qcom-caf/sm8750/audio/agm/service/src/graph_module.c:1954:47: note: forward declaration of \u0027struct param_id_spr_session_time_reset_info_t\u0027\n 1954 |     size_t param_payload_size \u003d sizeof(struct param_id_spr_session_time_reset_info_t);\n      |                                               ^\nhardware/qcom-caf/sm8750/audio/agm/service/src/graph_module.c:1964:24: error: use of undeclared identifier \u0027PARAM_ID_SPR_SESSION_TIME_RESET_INFO\u0027\n 1964 |     header-\u003eparam_id \u003d PARAM_ID_SPR_SESSION_TIME_RESET_INFO;\n      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nhardware/qcom-caf/sm8750/audio/agm/service/src/graph_module.c:1970:15: error: incomplete definition of type \u0027struct param_id_spr_session_time_reset_info_t\u0027\n 1970 |     reset_info-\u003emode \u003d SPR_SESSION_TIME_SKIP_RESET_GAPLESS_SWITCH;\n      |     ~~~~~~~~~~^\nhardware/qcom-caf/sm8750/audio/agm/service/src/graph_module.c:1954:47: note: forward declaration of \u0027struct param_id_spr_session_time_reset_info_t\u0027\n 1954 |     size_t param_payload_size \u003d sizeof(struct param_id_spr_session_time_reset_info_t);\n      |                                               ^\nhardware/qcom-caf/sm8750/audio/agm/service/src/graph_module.c:1970:24: error: use of undeclared identifier \u0027SPR_SESSION_TIME_SKIP_RESET_GAPLESS_SWITCH\u0027\n 1970 |     reset_info-\u003emode \u003d SPR_SESSION_TIME_SKIP_RESET_GAPLESS_SWITCH;\n      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n4 errors generated.\n```",
+      "revId": "0792ead97ca6b23063a28476362bdbdb049fa773",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
