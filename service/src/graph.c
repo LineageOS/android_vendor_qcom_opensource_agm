@@ -1359,7 +1359,7 @@ int graph_rw_acdb_param(void *payload, size_t payload_size, bool is_param_write)
 
     AGM_LOGD("blob size = %d", payloadACDBTunnelInfo->blob_size);
     AGM_LOGD("actual size = 0x%zx", actual_size);
-    AGM_LOGI("num kvs = %d", kv.num_kvs);
+    AGM_LOGI("num kvs = %zu", kv.num_kvs);
     ptr = kv.kv;
     for (i = 0; i < kv.num_kvs; i++) {
         AGM_LOGI("kv %d %x", i, *ptr++);
