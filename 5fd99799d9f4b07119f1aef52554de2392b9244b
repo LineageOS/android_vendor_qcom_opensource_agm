@@ -16,6 +16,24 @@
       "message": "decision on this, fine on sm8450, not going into anything newer than 8650 HAL.",
       "revId": "5fd99799d9f4b07119f1aef52554de2392b9244b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7b16256_71fb6087",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38138
+      },
+      "writtenOn": "2026-12-21T21:27:52Z",
+      "side": 1,
+      "message": "Please accept my deep gratitude for approving this",
+      "parentUuid": "421ced8f_7cb84583",
+      "revId": "5fd99799d9f4b07119f1aef52554de2392b9244b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
