@@ -27,6 +27,8 @@ cc_library_shared {
         "vendor.qti.hardware.agm-V1-ndk",
     ],
 
+    header_libs: ["libagm_headers"],
+
     static_libs: [
         "libagmaidltypeconverter",
         "libaidlcommonsupport",
