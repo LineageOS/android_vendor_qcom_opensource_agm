@@ -13,7 +13,7 @@ cc_library_shared {
     vendor: true,
 
     cflags: [
-        "-DACDB_DELTA_FILE_PATH=\"/data/vendor/audio/acdbdata/delta\"",
+        "-DACDB_DELTA_FILE_PATH=/data/vendor/audio/acdbdata/delta",
         "-DACDB_PATH=\"/vendor/etc/acdbdata/\"",
         "-DAGM_DEBUG_METADATA",
         "-DAGM_USE_CUTILS",
